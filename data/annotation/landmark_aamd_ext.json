@@ -1,0 +1,37 @@
+{
+  "landmarks": [
+    "MOLD_ON_WORKBENCH_CZT",
+    "MOLD_ON_ROB_P",
+    "MOLD_ON_MATERIAL_RACK_MT",
+    "MOLD_TILTED_ON_WORKBENCH_CZT",
+    "MOLD_WRONG_ID_ON_WORKBENCH_CZT",
+    "SILICONE_CONTAINER_ON_WORKBENCH_CZT",
+    "SILICONE_CONTAINER_TILTED_ON_WORKBENCH_CZT",
+    "PIGMENT_BOTTLE_ON_MATERIAL_RACK_MT",
+    "PIGMENT_BOTTLE_TIPPED_ON_MATERIAL_RACK_MT",
+    "TEST_TUBE_ON_SCALE",
+    "UNCAPPED_TEST_TUBE_ON_SCALE",
+    "CAPPED_EMPTY_TEST_TUBE_ON_SCALE",
+    "TUBE_LID_OPEN_STATE_ON_CAP_MACHINE",
+    "TUBE_PRESENT_ON_CAP_MACHINE",
+    "TUBE_PRESENT_ON_VACUUM_DRYER",
+    "VACUUM_DRYER_OPEN_STATE",
+    "SILICONE_ON_MOLD",
+    "SILICONE_SPILLED_ON_MATERIAL_RACK_MT",
+    "PIGMENT_SPILLED_ON_WORKBENCH_CZT",
+    "SCALE_READING_AVAILABLE",
+    "SCALE_WEIGHT_IN_RANGE"
+  ],
+  "location_aliases": {
+    "MT": "material rack on workbench (czt)",
+    "ROB_P": "mobile robot platform (rob_p)",
+    "WLT": "material station (wlt)",
+    "ST": "shaking device (st)",
+    "CP": "capping device (cp)",
+    "BL": "scale (bl)",
+    "TTR0": "test tube rack 1 (ttr0)",
+    "SGPB": "silicone preparation tray (sgpb)",
+    "TTR1": "test tube rack 2 (ttr1)",
+    "GZX": "vacuum drying oven (gzx)"
+  }
+}

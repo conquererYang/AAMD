@@ -1,0 +1,21 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+The dataset in this repository is distributed under CC BY 4.0.
+Legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+Licence summary: https://creativecommons.org/licenses/by/4.0/
+
+You may share and adapt the licensed material for any purpose, including commercially, provided that you give appropriate credit, link to the licence, and indicate changes. No endorsement by the original authors is implied. The linked legal code governs the licence.
+
+Attribution and provenance
+--------------------------
+Original visual dataset: Shiwei Lin (2025), "sdls anomaly detect", version 2.
+https://doi.org/10.6084/m9.figshare.29234663.v2
+Related publication: Lin, S. et al., "A Visual Dataset for Anomaly Detection in Self-Driving Laboratories", Scientific Data 12, 1787 (2025).
+https://doi.org/10.1038/s41597-025-06060-y
+The source dataset's supplied licence declares CC BY 4.0.
+
+AAMD diagnostic extension: candidate action-state chains, active observation targets and handling annotations supplied for "How a Self-Driving Laboratory Gets Experiments Back on Track by Tracing Anomalies Upstream", by Yang Yang, Jiankun Yang, Haibo Lu, Huaping Liu and Wen Gao. Extension supplied and released by Yang Yang under CC BY 4.0.
+
+Release preparation changes: repaired JSON punctuation and redundant braces, removed glossary comments, structured landmark notes, and added a derived manuscript-case index and validation report. Original images, diagnostic annotation values and record order are retained. See README.md and data/annotation/release_validation.json.
+
+This data licence does not assert rights over separately released future software. No warranty of scientific correctness or fitness for autonomous laboratory control is provided.

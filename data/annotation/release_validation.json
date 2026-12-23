@@ -1,0 +1,195 @@
+{
+  "inspection_records": 2788,
+  "normal_records": 1005,
+  "anomalous_records": 1783,
+  "numbered_images": 1671,
+  "all_jpeg_files": 1673,
+  "extended_records": 478,
+  "extended_distinct_images": 308,
+  "distinct_source_case_ids": 38,
+  "indexed_records": 328,
+  "extended_records_outside_study_steps": 150,
+  "candidate_count_distribution": {
+    "4": 5,
+    "3": 7,
+    "1": 14,
+    "0": 5,
+    "2": 2
+  },
+  "literal_landmark_strings_full": 99,
+  "literal_landmark_strings_study": 94,
+  "syntax_repairs": [
+    {
+      "kind": "period_to_comma",
+      "source_line": 14631
+    },
+    {
+      "kind": "period_to_comma",
+      "source_line": 19692
+    },
+    {
+      "kind": "remove_redundant_object_wrapper",
+      "source_line": 36211
+    },
+    {
+      "kind": "remove_redundant_object_wrapper",
+      "source_line": 36408
+    },
+    {
+      "kind": "remove_redundant_object_wrapper",
+      "source_line": 36605
+    },
+    {
+      "kind": "remove_redundant_object_wrapper",
+      "source_line": 36802
+    },
+    {
+      "kind": "remove_redundant_object_wrapper",
+      "source_line": 36999
+    },
+    {
+      "kind": "remove_redundant_object_wrapper",
+      "source_line": 37196
+    },
+    {
+      "kind": "remove_redundant_object_wrapper",
+      "source_line": 37393
+    },
+    {
+      "kind": "remove_redundant_object_wrapper",
+      "source_line": 37590
+    },
+    {
+      "kind": "remove_redundant_object_wrapper",
+      "source_line": 37787
+    },
+    {
+      "kind": "remove_redundant_object_wrapper",
+      "source_line": 37984
+    },
+    {
+      "kind": "remove_redundant_object_wrapper",
+      "source_line": 38181
+    },
+    {
+      "kind": "remove_trailing_comma",
+      "source_line": 41642
+    },
+    {
+      "kind": "remove_trailing_comma",
+      "source_line": 41761
+    },
+    {
+      "kind": "remove_trailing_comma",
+      "source_line": 41850
+    },
+    {
+      "kind": "remove_trailing_comma",
+      "source_line": 41939
+    },
+    {
+      "kind": "remove_trailing_comma",
+      "source_line": 42098
+    },
+    {
+      "kind": "remove_trailing_comma",
+      "source_line": 42197
+    },
+    {
+      "kind": "remove_trailing_comma",
+      "source_line": 42456
+    },
+    {
+      "kind": "remove_redundant_object_wrapper",
+      "source_line": 49093
+    },
+    {
+      "kind": "remove_redundant_object_wrapper",
+      "source_line": 49290
+    },
+    {
+      "kind": "remove_redundant_object_wrapper",
+      "source_line": 49487
+    },
+    {
+      "kind": "remove_redundant_object_wrapper",
+      "source_line": 49684
+    },
+    {
+      "kind": "remove_redundant_object_wrapper",
+      "source_line": 49881
+    },
+    {
+      "kind": "remove_redundant_object_wrapper",
+      "source_line": 50078
+    },
+    {
+      "kind": "remove_redundant_object_wrapper",
+      "source_line": 50275
+    },
+    {
+      "kind": "remove_redundant_object_wrapper",
+      "source_line": 50472
+    },
+    {
+      "kind": "remove_redundant_object_wrapper",
+      "source_line": 50669
+    },
+    {
+      "kind": "remove_redundant_object_wrapper",
+      "source_line": 50866
+    },
+    {
+      "kind": "remove_redundant_object_wrapper",
+      "source_line": 51063
+    },
+    {
+      "kind": "insert_missing_observation_separator",
+      "source_line": 52469
+    },
+    {
+      "kind": "insert_missing_observation_separator",
+      "source_line": 52715
+    },
+    {
+      "kind": "insert_missing_observation_separator",
+      "source_line": 52961
+    },
+    {
+      "kind": "insert_missing_observation_separator",
+      "source_line": 53207
+    },
+    {
+      "kind": "insert_missing_observation_separator",
+      "source_line": 53453
+    },
+    {
+      "kind": "insert_missing_observation_separator",
+      "source_line": 53699
+    },
+    {
+      "kind": "insert_missing_observation_separator",
+      "source_line": 53945
+    },
+    {
+      "kind": "insert_missing_observation_separator",
+      "source_line": 54191
+    },
+    {
+      "kind": "insert_missing_observation_separator",
+      "source_line": 54437
+    },
+    {
+      "kind": "insert_missing_observation_separator",
+      "source_line": 54683
+    },
+    {
+      "kind": "insert_missing_observation_separator",
+      "source_line": 54929
+    }
+  ],
+  "landmark_reference_entries": 21,
+  "location_aliases": 10,
+  "source_directory_unchanged": true,
+  "copy_policy": "All original image files, including two redundant 1650 copies, preserved; source diagnostic values and record order unchanged."
+}
